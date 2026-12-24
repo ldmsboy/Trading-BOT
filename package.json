@@ -1,0 +1,12 @@
+{
+  "name": "trading-bot",
+  "version": "1.0.0",
+  "description": "Aplicación web moderna con HTML, CSS y JS vainilla",
+  "scripts": {
+    "start": "live-server public",
+    "build": "echo 'No build step for vanilla JS'"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}

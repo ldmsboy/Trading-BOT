@@ -1,0 +1,7 @@
+/* Estilos globales para la aplicación Trading Bot */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+}
